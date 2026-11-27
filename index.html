@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>registerform</title>
+</head>
+<body>
+   
+    <h1> Register - Create Account</h1>
+    <form>
+         <div class="form-row">
+        <label><span class="required">*</span>Your Name</label>
+        <input type="text" class="name" required>
+    </div>
+
+    <div class="form-row">
+        <label><span class="required">*</span>E-Mail ID</label>
+        <input type="email" class="email" required>
+    </div>
+
+    <div class="form-row">
+        <label><span class="required">*</span>Alternate<br>E-Mail ID</label>
+        <input type="email" class="email" required>
+    </div>
+    
+    <div class="phone-heading">
+       <spam style="width:140px;">Country Code</spam> &nbsp;-&nbsp; <spam style="width:140px;">City Code</spam>
+        &nbsp;-&nbsp; <spam style="width:140px;">Phone Number</spam>
+    </div>
+
+    <div class="form-row">
+        <label>Your Phone</label>
+        <div class="phone-fields">
+            <input type="text" class="phone">
+            -
+            <input type="text" class="phone">
+            -
+            <input type="text" class="phone">
+        </div>
+    </div>
+
+    <div class="form-row">
+        <label>Mobile Phone</label>
+        <input type="text" class="mobile">
+    </div>
+
+    <div class="form-row">
+        <label><span class="required">*</span>Your Postal<br>Address</label>
+        <textarea required></textarea>
+    </div>
+
+    <div class="form-row">
+        <label><span class="required">*</span>Country</label>
+
+        <select required>
+            <option value="">----------Select One----------</option>
+            <option>India</option>
+            <option>USA</option>
+            <option>United Kingdom</option>
+            <option>Germany</option>
+            <option>Australia</option>
+            <option>Canada</option>
+        </select>
+    </div>
+
+    <div class="form-row">
+        <label><span class="required">*</span>Password</label>
+        <input type="password" class="password" required>
+    </div>
+
+    <div class="form-row">
+        <label><span class="required">*</span>Re - Enter<br>Password</label>
+        <input type="password" class="password" required>
+    </div>
+
+    <div class="terms">
+        <input type="checkbox" required>
+        I accept the <a href="#">Terms of Use</a>
+    </div>
+
+    <div class="buttons">
+        <button type="submit">Continue &gt;&gt;</button>
+        <button type="reset">Reset</button>
+    </div>
+    </form>
+</body>
+</html>

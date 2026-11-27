@@ -1,0 +1,91 @@
+      body{
+            font-family: Arial, sans-serif;
+            background-color: white;
+
+        }
+        .container{
+            width: 750px;
+            margin: 30px auto;
+            padding: 20px;
+
+        }
+        h1{
+            font-size: 30px;
+            margin-bottom: 55px;
+
+        }
+        .form-row{
+            display: flex;
+          align-items: center;
+        margin-bottom: 20px;
+
+        }
+        label{
+            width: 150px;
+            text-align: right;
+            font-size: 20px;
+            margin-right: 16px;
+            line-height: 1.5;
+        }
+        .required{
+            color: red;
+        }
+        input[type="text"],
+         input[type="email"], 
+         input[type="password"],
+         textarea{
+            padding: 7px;
+            border: 2px solid #ccc;
+            font-size: 16px;
+            box-sizing: border-box;
+        }
+        .name{
+            width: 380px;
+        }
+        .email{
+            width: 550px;
+        }
+        .phone{
+            width: 140px;
+        }
+        .mobile{
+            width: 380px;
+        }
+        textarea{
+            width: 550px;
+            height: 120px;
+        }
+        select{
+            width: 270px;
+            padding: 5px;
+            font-size: 16px;
+        }
+        .phone-heading {
+            margin-left: 175px;
+            margin-bottom: 20px;
+            font-size: 20px;
+          display: flex;
+          gap: 20px;
+        }
+        
+        .terms {
+            margin-left: 150px;
+            margin-top: 35px;
+            font-size: 20px;
+            font-weight: bold;
+        }
+        .terms a{
+            color: blue;
+        
+        }
+        .buttons {
+            margin-left: 170px;
+            margin-top: 25px;
+        }
+        button {
+            padding: 7px 20px;
+            font-size: 16px;
+            margin-right: 15px;
+            cursor: pointer;
+        }
+  
